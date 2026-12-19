@@ -159,24 +159,47 @@ select {
   overflow-y: auto;
 }
 
+.list-row {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+
+.list-detail {
+  flex: none;
+  margin-right: 12px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.list-detail:hover {
+  border-color: var(--accent);
+}
+
 .list-item {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  width: 100%;
-  padding: 12px 16px;
+  flex: 1;
+  min-width: 0;
+  padding: 12px 8px 12px 16px;
   border: none;
-  border-bottom: 1px solid var(--line);
   background: none;
   text-align: left;
   cursor: pointer;
 }
 
-.list-item:hover {
+.list-row:hover {
   background: var(--bg-soft);
 }
 
-.list-item[aria-current='true'] {
+.list-row[data-selected='true'] {
   background: var(--accent-soft);
 }
 

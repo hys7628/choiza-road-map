@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { kakaoSearchLink } from '../lib/filters.ts';
 import type { Restaurant } from '../types.ts';
 
 type Props = {
@@ -19,7 +20,7 @@ export function RestaurantList({ restaurants, selectedId, onSelect, emptyMessage
   return (
     <ul className="list">
       {restaurants.map((r) => (
-        <li key={r.id}>
+        <li key={r.id} className="list-row" data-selected={r.id === selectedId}>
           <button
             type="button"
             ref={r.id === selectedId ? selectedRef : undefined}
@@ -33,6 +34,15 @@ export function RestaurantList({ restaurants, selectedId, onSelect, emptyMessage
               {r.appearances.length > 1 && ` · ${r.appearances.length}회 등장`}
             </span>
           </button>
+          <a
+            className="list-detail"
+            href={kakaoSearchLink(r)}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`${r.name} 카카오맵에서 자세히 보기`}
+          >
+            자세히 보기
+          </a>
         </li>
       ))}
     </ul>

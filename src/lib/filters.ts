@@ -46,9 +46,9 @@ export function youtubeLink(a: Appearance): string {
   return `https://youtu.be/${a.videoId}${a.timestampSec ? `?t=${a.timestampSec}` : ''}`;
 }
 
-/** 카카오 장소 ID는 쓰지 않으므로 "시·군·구 상호" 검색 화면을 연다 */
+/** 카카오 장소 ID는 쓰지 않으므로 "시·도 시·군·구 상호" 검색 화면을 연다. 중구처럼 여러 도시에 있는 구가 많아 시·도까지 넣는다 */
 export const kakaoSearchLink = (r: Restaurant) =>
-  `https://map.kakao.com/link/search/${encodeURIComponent(`${r.sigungu} ${r.name}`)}`;
+  `https://map.kakao.com/link/search/${encodeURIComponent([...new Set([r.sido, r.sigungu]), r.name].join(' '))}`;
 
 export const kakaoDirectionsLink = (r: Restaurant) =>
   `https://map.kakao.com/link/to/${encodeURIComponent(r.name)},${r.lat},${r.lng}`;
