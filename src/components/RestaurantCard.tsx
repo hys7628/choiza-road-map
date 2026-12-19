@@ -1,5 +1,6 @@
 import { kakaoDirectionsLink, kakaoSearchLink, youtubeLink } from '../lib/filters.ts';
 import type { Restaurant } from '../types.ts';
+import { ShareButton } from './ShareButton.tsx';
 
 type Props = { restaurant: Restaurant; onClose: () => void };
 
@@ -36,6 +37,7 @@ export function RestaurantCard({ restaurant: r, onClose }: Props) {
         <a href={kakaoSearchLink(r)} target="_blank" rel="noreferrer">
           카카오맵에서 찾기
         </a>
+        <ShareButton restaurant={r} />
         <a href={kakaoDirectionsLink(r)} target="_blank" rel="noreferrer" className="primary">
           길찾기
         </a>

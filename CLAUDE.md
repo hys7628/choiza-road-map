@@ -32,11 +32,13 @@
 ├─ CLAUDE.md
 ├─ package.json            # 웹과 스크립트를 한 패키지로 관리 (Node 22+)
 ├─ .env.example            # 필요한 키 목록 (값 없이)
+├─ public/                 # og.jpg(카톡 미리보기 그림 1200×630), favicon.svg
 ├─ src/                    # React 웹앱
 │  ├─ App.tsx              # data/restaurants.json을 번들에 포함해 읽음
-│  ├─ components/          # MapView(따로 불러옴), FilterBar, RestaurantList, RestaurantCard
+│  ├─ components/          # MapView(따로 불러옴), FilterBar, RestaurantList, RestaurantCard, ShareButton
 │  ├─ lib/diorama/         # 3D 지도: style(바탕 지도), tiles(타일 읽기), plan(무엇을 어디에 놓을지), models(모형), layer(three.js 레이어), icons(멀리서 볼 때 아이콘), geo(계산), theme(색)
 │  ├─ lib/filters.ts       # 필터·선택지 계산, 유튜브/카카오 링크 (순수 함수)
+│  ├─ lib/share.ts         # 공개 주소, 가게별 공유 주소, 제보 링크
 │  └─ types.ts             # 웹·스크립트 공용 타입 (data/*.json 형태)
 ├─ scripts/                # 데이터 파이프라인 (tsx로 실행)
 │  ├─ collect-youtube.ts   # 새 영상 수집 → data/videos.json
@@ -47,6 +49,7 @@
 │  ├─ geocode.ts           # 인허가 API로 장소 확정, restaurants 목록 생성
 │  ├─ check-status.ts      # 인허가 대장으로 영업 여부 확인 → 폐업이면 closed.json으로 이동
 │  ├─ pipeline.ts          # 위 단계를 순서대로 실행
+│  ├─ share-pages.ts       # 빌드 때 가게별 공유 페이지(dist/s/관리번호/)와 미리보기 태그 생성 (Vite 플러그인)
 │  ├─ lib/                 # env(.env 로딩), io(data/ 읽기·쓰기), http(재시도), license(인허가 API·좌표 변환), normalize
 │  └─ *.test.ts            # vitest
 ├─ data/
@@ -203,6 +206,9 @@ type ClosedRestaurant = Restaurant & {
 - 목록의 가게마다 오른쪽에 "자세히 보기"(카카오맵 검색 링크)를 둔다.
 - 가게 클릭 시 카드: 상호, 음식 종류, 주소, 등장 회차 목록, "영상 보기"(`https://youtu.be/{videoId}?t={timestampSec}`), 카카오맵 검색·길찾기 링크(API 없이 URL만 사용).
 - 필터: 지역(시·도 → 시·군·구), 음식 종류. 필터 결과가 지도와 목록에 동시에 반영.
+- 공유: 카드의 "공유하기"는 `/s/{관리번호}/` 주소를 보낸다. 카카오톡 등은 스크립트를 실행하지 않으므로 미리보기 태그(og)는 빌드 때 만든 HTML에 들어 있어야 한다. 폐업한 가게의 링크는 404.html(같은 앱)이 받아 안내한다.
+- 공개 주소가 바뀌면 `src/lib/share.ts`의 `SITE_URL`을 고친다. 빌드 경로와 미리보기 태그가 이 값을 쓴다.
+- "팬이 만든 비공식 지도" 표시와 제보 링크(만든 사람의 인스타그램 DM)는 지우지 않는다.
 - 모바일에서 맛집 가는 길에 여는 용도가 주력이므로 모바일 레이아웃을 우선한다.
 - UI 문구는 한국어.
 
