@@ -2880,18 +2880,6 @@
   },
   {
     "videoId": "TFMKRkz7gkE",
-    "name": "거대곰탕",
-    "region": "",
-    "timestampSec": 1773,
-    "confidence": "high",
-    "sources": [
-      "https://www.youtube.com/watch?v=TFMKRkz7gkE&t=1773s",
-      "https://www.youtube.com/watch?v=1g6f1m__rgg"
-    ],
-    "note": "JY투어: 오래 갈 브랜드. 쇼츠 화면 자막 '거대곰탕'"
-  },
-  {
-    "videoId": "TFMKRkz7gkE",
     "name": "거대갈비",
     "region": "부산 해운대구 중동",
     "timestampSec": 1783,

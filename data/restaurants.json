@@ -1175,7 +1175,7 @@
   },
   {
     "id": "3230000-101-2001-17173",
-    "name": "함경도찹쌀순대",
+    "name": "함경도 찹쌀순대",
     "category": "국밥·탕",
     "bizType": "한식",
     "sido": "서울",
@@ -1196,6 +1196,13 @@
         "videoId": "dmluoNbxMVs",
         "title": "24시간 영업하는 송파 탑티어 순대국",
         "publishedAt": "2026-08-09T10:59:59Z"
+      },
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=glnsdmR_xTc",
+        "videoId": "glnsdmR_xTc",
+        "title": "[SUB] 순댓국 소개팅 애프터 가능? w/친동생 밴지 | 최자로드 온더웨이 EP.07",
+        "publishedAt": "2025-09-11T09:00:14Z"
       }
     ],
     "lastCheckedAt": "2026-12-19T10:38:02.767Z"
@@ -2084,6 +2091,13 @@
         "title": "고인물 특집 w/ 신기루, 맛타고라스, 비밀이야 | 최자로드 배부른 소리 EP.01",
         "publishedAt": "2026-06-11T09:00:01Z",
         "timestampSec": 2862
+      },
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=GKqA4DvWlEU",
+        "videoId": "GKqA4DvWlEU",
+        "title": "\"오늘 준비한 고기 태우는 육식맨부터 보시죠\" 폼 미친 삼겹살과 정성 넘치는 반찬 w/@YOOXICMAN  | 최자로드9 EP. 07",
+        "publishedAt": "2024-06-27T09:01:59Z"
       }
     ],
     "lastCheckedAt": "2026-12-19T13:40:41.441Z"
@@ -2436,6 +2450,33 @@
     "lastCheckedAt": "2026-12-19T12:56:51.006Z"
   },
   {
+    "id": "3200000-101-2009-00149",
+    "name": "팔공",
+    "category": "중식",
+    "bizType": "한식",
+    "sido": "서울",
+    "sigungu": "관악구",
+    "address": "서울특별시 관악구 남부순환로 1680, 지하1층 (신림동)",
+    "lat": 37.484088,
+    "lng": 126.937094,
+    "license": {
+      "service": "general",
+      "orgCode": "3200000",
+      "name": "중화요리팔공",
+      "roadAddress": "서울특별시 관악구 남부순환로 1680, 지하1층 (신림동)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=h9VbNzUL2uk",
+        "videoId": "h9VbNzUL2uk",
+        "title": "팔공",
+        "publishedAt": "2026-04-03T13:18:04Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
+  },
+  {
     "id": "3020000-101-2023-00363",
     "name": "메르신 케밥",
     "category": "기타",
@@ -2461,6 +2502,33 @@
       }
     ],
     "lastCheckedAt": "2026-12-19T10:38:02.767Z"
+  },
+  {
+    "id": "3010000-101-2001-13820",
+    "name": "하동진",
+    "category": "한식",
+    "bizType": "한식",
+    "sido": "서울",
+    "sigungu": "중구",
+    "address": "서울특별시 중구 다산로 253-1 (흥인동,지상1층)",
+    "lat": 37.565754,
+    "lng": 127.015913,
+    "license": {
+      "service": "general",
+      "orgCode": "3010000",
+      "name": "하동진",
+      "roadAddress": "서울특별시 중구 다산로 253-1 (흥인동,지상1층)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=WUQb3lTnk3Y",
+        "videoId": "WUQb3lTnk3Y",
+        "title": "하동진",
+        "publishedAt": "2026-03-23T02:29:01Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
   },
   {
     "id": "3000000-101-2014-00393",
@@ -2517,6 +2585,33 @@
     "lastCheckedAt": "2026-12-19T12:56:51.006Z"
   },
   {
+    "id": "3030000-101-2024-00062",
+    "name": "마마리마켓",
+    "category": "한식",
+    "bizType": "한식",
+    "sido": "서울",
+    "sigungu": "성동구",
+    "address": "서울특별시 성동구 연무장18길 16, 1층, 2층 (성수동2가)",
+    "lat": 37.539262,
+    "lng": 127.061964,
+    "license": {
+      "service": "general",
+      "orgCode": "3030000",
+      "name": "마마리 펍",
+      "roadAddress": "서울특별시 성동구 연무장18길 16, 1층, 2층 (성수동2가)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=CjUlUkvdXkc",
+        "videoId": "CjUlUkvdXkc",
+        "title": "[SUB] 엄마 고향으로 뭉친 맛도리 러버 형제 🍖 | 최자로드 온더웨이 EP.28",
+        "publishedAt": "2026-03-06T10:00:01Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
+  },
+  {
     "id": "3000000-101-2018-00134",
     "name": "하영슈퍼",
     "category": "한식",
@@ -2542,6 +2637,40 @@
       }
     ],
     "lastCheckedAt": "2026-12-19T10:38:02.767Z"
+  },
+  {
+    "id": "5810000-101-1995-00166",
+    "name": "한우촌",
+    "category": "고기",
+    "bizType": "한식",
+    "sido": "광주",
+    "sigungu": "서구",
+    "address": "전남광주통합특별시 서구 운천로162번길 10 (쌍촌동,(1층))",
+    "lat": 35.147278,
+    "lng": 126.857973,
+    "license": {
+      "service": "general",
+      "orgCode": "5810000",
+      "name": "한우촌",
+      "roadAddress": "전남광주통합특별시 서구 운천로162번길 10 (쌍촌동,(1층))"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=kv2ohUhQgtM",
+        "videoId": "kv2ohUhQgtM",
+        "title": "당일 도축한 신선한 생고기의 향연 🥩 | 최자로드 온더웨이 EP. 27",
+        "publishedAt": "2026-02-26T09:00:01Z"
+      },
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=8Hb89swwdbY",
+        "videoId": "8Hb89swwdbY",
+        "title": "광주 한우촌",
+        "publishedAt": "2025-12-29T03:23:44Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
   },
   {
     "id": "3030000-101-1994-05346",
@@ -2919,6 +3048,33 @@
     "lastCheckedAt": "2026-12-19T10:38:02.767Z"
   },
   {
+    "id": "3220000-101-2009-01080",
+    "name": "시시오",
+    "category": "일식",
+    "bizType": "한식",
+    "sido": "서울",
+    "sigungu": "강남구",
+    "address": "서울특별시 강남구 선릉로89길 7 (역삼동,지하1층)",
+    "lat": 37.503441,
+    "lng": 127.04878,
+    "license": {
+      "service": "general",
+      "orgCode": "3220000",
+      "name": "시시오",
+      "roadAddress": "서울특별시 강남구 선릉로89길 7 (역삼동,지하1층)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=yrg03IgopB8",
+        "videoId": "yrg03IgopB8",
+        "title": "[SUB] 마음을 다스릴 땐 🔥 매운 음식 🔥 | 최자로드 온더웨이 EP. 17",
+        "publishedAt": "2025-12-11T09:00:05Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
+  },
+  {
     "id": "3000000-101-2001-12166",
     "name": "중국",
     "category": "중식",
@@ -2944,6 +3100,60 @@
       }
     ],
     "lastCheckedAt": "2026-12-19T10:38:02.767Z"
+  },
+  {
+    "id": "3210000-101-2025-00254",
+    "name": "거대 곰탕",
+    "category": "국밥·탕",
+    "bizType": "한식",
+    "sido": "서울",
+    "sigungu": "서초구",
+    "address": "서울특별시 서초구 사임당로 157, 릿타워 B1층 (서초동)",
+    "lat": 37.492416,
+    "lng": 127.026836,
+    "license": {
+      "service": "general",
+      "orgCode": "3210000",
+      "name": "(주)거대곰탕",
+      "roadAddress": "서울특별시 서초구 사임당로 157, 릿타워 B1층 (서초동)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=uNKLPete4Yc",
+        "videoId": "uNKLPete4Yc",
+        "title": "[SUB] 거~~대한 곰탕! 먹어 봤니? w/맛타고라스,  | 최자로드 온더웨이 EP.15",
+        "publishedAt": "2025-11-20T09:00:02Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
+  },
+  {
+    "id": "3220000-101-2024-01058",
+    "name": "스시스즈메",
+    "category": "일식",
+    "bizType": "일식",
+    "sido": "서울",
+    "sigungu": "강남구",
+    "address": "서울특별시 강남구 언주로174길 22, 지하1층 (신사동)",
+    "lat": 37.528093,
+    "lng": 127.035687,
+    "license": {
+      "service": "general",
+      "orgCode": "3220000",
+      "name": "스시 스즈메",
+      "roadAddress": "서울특별시 강남구 언주로174길 22, 지하1층 (신사동)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=yu5TucnhyaA",
+        "videoId": "yu5TucnhyaA",
+        "title": "[SUB] 우리는 TEAM SUSHI예요!!!🍣 w/개코, 신스 | 최자로드 온더웨이 EP.14",
+        "publishedAt": "2025-11-13T10:00:14Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
   },
   {
     "id": "3220000-101-2009-00938",
@@ -3137,6 +3347,33 @@
     "lastCheckedAt": "2026-12-19T10:38:02.767Z"
   },
   {
+    "id": "3020000-101-2015-00485",
+    "name": "모코시야",
+    "category": "일식",
+    "bizType": "한식",
+    "sido": "서울",
+    "sigungu": "용산구",
+    "address": "서울특별시 용산구 백범로87길 50-1, 지상1층 (원효로1가)",
+    "lat": 37.539413,
+    "lng": 126.969486,
+    "license": {
+      "service": "general",
+      "orgCode": "3020000",
+      "name": "모코시야",
+      "roadAddress": "서울특별시 용산구 백범로87길 50-1, 지상1층 (원효로1가)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=zlgHHgzFhfc",
+        "videoId": "zlgHHgzFhfc",
+        "title": "[SUB] 1끼 5라멘 in 모코시야 w/친동생 밴지 | 최자로드 온더웨이 EP.06",
+        "publishedAt": "2025-09-04T09:00:01Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
+  },
+  {
     "id": "3680000-101-1992-00090",
     "name": "통일면옥",
     "category": "면",
@@ -3217,6 +3454,33 @@
       }
     ],
     "lastCheckedAt": "2026-12-19T12:56:51.006Z"
+  },
+  {
+    "id": "3220000-101-2025-00236",
+    "name": "모던샤브하우스",
+    "category": "한식",
+    "bizType": "한식",
+    "sido": "서울",
+    "sigungu": "강남구",
+    "address": "서울특별시 강남구 테헤란로 152, 강남파이낸스센터 지상1층 (역삼동)",
+    "lat": 37.49981,
+    "lng": 127.036629,
+    "license": {
+      "service": "general",
+      "orgCode": "3220000",
+      "name": "(주)썬앳푸드 모던샤브하우스 강남파이낸스센터점",
+      "roadAddress": "서울특별시 강남구 테헤란로 152, 강남파이낸스센터 지상1층 (역삼동)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=JnoF4ZykXAc",
+        "videoId": "JnoF4ZykXAc",
+        "title": "[SUB] PT 받고 모던샤브하우스에서 단백질 보충 | 최자로드 온더웨이 EP.03",
+        "publishedAt": "2025-07-24T09:01:49Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
   },
   {
     "id": "4331000-101-1995-00065",
@@ -3354,6 +3618,60 @@
     "lastCheckedAt": "2026-12-19T12:56:51.006Z"
   },
   {
+    "id": "3010000-101-2024-00215",
+    "name": "산지",
+    "category": "한식",
+    "bizType": "한식",
+    "sido": "서울",
+    "sigungu": "중구",
+    "address": "서울특별시 중구 다산로 32, 1층 104호 (신당동, 남산타운)",
+    "lat": 37.549013,
+    "lng": 127.009281,
+    "license": {
+      "service": "general",
+      "orgCode": "3010000",
+      "name": "산지",
+      "roadAddress": "서울특별시 중구 다산로 32, 1층 104호 (신당동, 남산타운)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=Q1acfyQ3xXk",
+        "videoId": "Q1acfyQ3xXk",
+        "title": "게 맛있는 K-브런치! 알이 꽉찬 반반 게장에 다다익선 집반찬 한상 w/SOLE 엄지윤  | 최자로드9 EP. 11",
+        "publishedAt": "2024-08-22T09:00:30Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
+  },
+  {
+    "id": "4160000-101-2021-00016",
+    "name": "돌담집",
+    "category": "한식",
+    "bizType": "한식",
+    "sido": "경기",
+    "sigungu": "가평군",
+    "address": "경기도 가평군 설악면 한서로 106-1, 나동 1층",
+    "lat": 37.672586,
+    "lng": 127.503244,
+    "license": {
+      "service": "general",
+      "orgCode": "4160000",
+      "name": "돌담집",
+      "roadAddress": "경기도 가평군 설악면 한서로 106-1, 나동 1층"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=qF3pjv-kMpA",
+        "videoId": "qF3pjv-kMpA",
+        "title": "복날 맞이 이열치열! 자연 치유되는 신토불이 닭도리탕 w/YDG양동근  | 최자로드9 EP. 10",
+        "publishedAt": "2024-08-15T09:00:38Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
+  },
+  {
     "id": "3040000-101-1976-00655",
     "name": "서북면옥",
     "category": "면",
@@ -3408,6 +3726,33 @@
     "lastCheckedAt": "2026-12-19T10:38:02.767Z"
   },
   {
+    "id": "3120000-101-1994-00388",
+    "name": "봉구네가마솥순대국",
+    "category": "국밥·탕",
+    "bizType": "한식",
+    "sido": "서울",
+    "sigungu": "서대문구",
+    "address": "서울특별시 서대문구 증가로10길 50 (남가좌동,1층)",
+    "lat": 37.579167,
+    "lng": 126.924788,
+    "license": {
+      "service": "general",
+      "orgCode": "3120000",
+      "name": "봉구네순대",
+      "roadAddress": "서울특별시 서대문구 증가로10길 50 (남가좌동,1층)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=wi9uBAYxdN4",
+        "videoId": "wi9uBAYxdN4",
+        "title": "막창순대 업고 튀어! 돈설 수육까지 완벽한 덕질유발 순대덕후의 집(w/김재환, Padi) | 최자로드9 EP. 05",
+        "publishedAt": "2024-06-13T09:00:03Z"
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
+  },
+  {
     "id": "3220000-101-2015-00172",
     "name": "비야게레로",
     "category": "양식",
@@ -3460,6 +3805,34 @@
       }
     ],
     "lastCheckedAt": "2026-12-19T10:38:02.767Z"
+  },
+  {
+    "id": "3220000-101-2018-00957",
+    "name": "신비갈비살",
+    "category": "고기",
+    "bizType": "한식",
+    "sido": "서울",
+    "sigungu": "강남구",
+    "address": "서울특별시 강남구 강남대로158길 15, 1층 (신사동)",
+    "lat": 37.519102,
+    "lng": 127.020135,
+    "license": {
+      "service": "general",
+      "orgCode": "3220000",
+      "name": "신비 갈비살",
+      "roadAddress": "서울특별시 강남구 강남대로158길 15, 1층 (신사동)"
+    },
+    "appearances": [
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=851eK2oD1eY",
+        "videoId": "851eK2oD1eY",
+        "title": "롱타임노소고기(LTNS) 안재홍과 육즙 넘치는 대화💦💦  | 최자로드8 최종화",
+        "publishedAt": "2024-01-18T09:00:11Z",
+        "timestampSec": 1390
+      }
+    ],
+    "lastCheckedAt": "2026-12-19T13:44:54.781Z"
   },
   {
     "id": "3010000-101-1994-10786",

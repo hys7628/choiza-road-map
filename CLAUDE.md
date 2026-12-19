@@ -242,4 +242,4 @@ type ClosedRestaurant = Restaurant & {
 - [ ] 구글 Custom Search JSON API를 새로 발급받아 쓸 수 있는지, 안 되면 대체 방법
 - [x] 영업 확인 방법 → 구글 Places 대신 행정안전부 인허가 API (무료, 사용자 결정)
 - [x] 인허가 API 실제 응답 확인 (2026-12-19) → 명세와 같은 구조. `scripts/__fixtures__/license-info.json`의 앞 두 건은 실제 응답
-- [ ] review-queue의 가게 중 지역 근거만 없는 곳(스시스즈메, 모코시야 등)은 영상에서 위치를 확인해 research.json의 `region`이나 pin으로 확정
+- [x] 지역 근거만 없던 설명란 가게 15곳(스시스즈메, 모코시야 등) → 영상 화면·발언과 인허가 기록을 대조해 pin으로 확정. 원조신촌설렁탕은 현재 위치가 영상에 나오지 않아 review-queue에 남김
