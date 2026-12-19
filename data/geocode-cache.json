@@ -539,9 +539,21 @@
     "checkedAt": "2026-12-19T12:55:41.134Z"
   },
   "https://www.youtube.com/watch?v=tHayPKxE7t0#은행나무": {
-    "status": "ambiguous",
-    "reason": "인허가 대장에 좌표가 없음. overrides의 pin에 lat·lng를 적으면 확정됨: 은행나무(전남광주통합특별시 강진군 강진읍 영랑로4길 30, 영업/정상, 5865000-101-1989-00001)",
-    "checkedAt": "2026-12-19T12:55:41.134Z"
+    "status": "ok",
+    "place": {
+      "id": "5865000-101-1989-00001",
+      "service": "general",
+      "orgCode": "5865000",
+      "name": "은행나무",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "전남광주통합특별시 강진군 강진읍 영랑로4길 30",
+      "lotAddress": "전남광주통합특별시 강진군 강진읍 남성리 19-5 (1,2층)",
+      "licensedOn": "1989-07-14",
+      "lat": 34.63994,
+      "lng": 126.770963
+    },
+    "checkedAt": "2026-12-19T13:43:07.191Z"
   },
   "https://www.youtube.com/watch?v=hYJVZtoY1qA#스시702": {
     "status": "ok",
@@ -2000,5 +2012,1042 @@
       "licensedOn": "2001-11-26"
     },
     "checkedAt": "2026-12-19T13:30:32.828Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#나리의집": {
+    "status": "ok",
+    "place": {
+      "id": "3020000-101-1999-07147",
+      "service": "general",
+      "orgCode": "3020000",
+      "name": "나리의집",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 용산구 이태원로 245 (한남동, 738-24 지상1층)",
+      "lotAddress": "서울특별시 용산구 한남동 738-24 지상1층",
+      "lat": 37.536902,
+      "lng": 127.000135,
+      "licensedOn": "1999-10-22"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#광명식당": {
+    "status": "ok",
+    "place": {
+      "id": "6510000-101-1995-00709",
+      "service": "general",
+      "orgCode": "6510000",
+      "name": "광명식당",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "제주특별자치도 제주시 중앙로13길 38, 1층 (일도일동)",
+      "lotAddress": "제주특별자치도 제주시 일도일동 1100-9",
+      "lat": 33.511587,
+      "lng": 126.528484,
+      "licensedOn": "1995-11-23"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#청실홍실": {
+    "status": "not_found",
+    "reason": "인허가 대장에서 \"청실홍실\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#부림식당": {
+    "status": "ok",
+    "place": {
+      "id": "3200000-101-1985-07235",
+      "service": "general",
+      "orgCode": "3200000",
+      "name": "부림식당",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 관악구 청룡길 9 (봉천동)",
+      "lotAddress": "서울특별시 관악구 봉천동 894-16",
+      "lat": 37.481436,
+      "lng": 126.946416,
+      "licensedOn": "1985-11-27"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#월래순교자관": {
+    "status": "ok",
+    "place": {
+      "id": "3160000-101-2014-00420",
+      "service": "general",
+      "orgCode": "3160000",
+      "name": "월래순교자관",
+      "bizType": "중국식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 구로구 디지털로19길 13, 1층 (가리봉동)",
+      "lotAddress": "서울특별시 구로구 가리봉동 127-5",
+      "lat": 37.48028,
+      "lng": 126.889838,
+      "licensedOn": "2014-11-27"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#남영돈": {
+    "status": "ok",
+    "place": {
+      "id": "3020000-101-1984-06521",
+      "service": "general",
+      "orgCode": "3020000",
+      "name": "남영돈",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 용산구 한강대로80길 17 (남영동,(지상1층))",
+      "lotAddress": "서울특별시 용산구 남영동 52-2 (지상1층)",
+      "lat": 37.542752,
+      "lng": 126.973779,
+      "licensedOn": "1984-10-18"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#대정양곱창": {
+    "status": "ok",
+    "place": {
+      "id": "3250000-101-1981-02158",
+      "service": "general",
+      "orgCode": "3250000",
+      "name": "대정양곱창신관",
+      "bizType": "식육(숯불구이)",
+      "status": "영업/정상",
+      "roadAddress": "부산광역시 중구 중구로23번길 32-1 (부평동2가, 9)",
+      "lotAddress": "부산광역시 중구 부평동2가 24-42 9",
+      "lat": 35.100176,
+      "lng": 129.026123,
+      "licensedOn": "1981-09-04"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#우촌숯불갈비": {
+    "status": "ok",
+    "place": {
+      "id": "3030000-101-1987-05065",
+      "service": "general",
+      "orgCode": "3030000",
+      "name": "우촌숯불갈비",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 성동구 장터길 44-1 (금호동4가)",
+      "lotAddress": "서울특별시 성동구 금호동4가 1116",
+      "lat": 37.548147,
+      "lng": 127.020701,
+      "licensedOn": "1987-07-10"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#동락식당": {
+    "status": "ok",
+    "place": {
+      "id": "5890000-101-1986-00008",
+      "service": "general",
+      "orgCode": "5890000",
+      "name": "동락식당",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "전남광주통합특별시 영광군 영광읍 현암길 55-8",
+      "lotAddress": "전남광주통합특별시 영광군 영광읍 백학리 25-2",
+      "lat": 35.276192,
+      "lng": 126.510901,
+      "licensedOn": "1986-11-24"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#미산민박식당": {
+    "status": "not_found",
+    "reason": "인허가 대장에 영업 중인 기록이 없음: 미산민박식당(강원특별자치도 인제군 상남면 내린천로 2076, 폐업 2024-07-02, 4331000-101-1997-00032)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#꽃돌이네": {
+    "status": "ok",
+    "place": {
+      "id": "3220000-101-2026-00523",
+      "service": "general",
+      "orgCode": "3220000",
+      "name": "꽃돌이네",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 강남구 언주로174길 29, 1층 103호 (신사동)",
+      "lotAddress": "서울특별시 강남구 신사동 639-7",
+      "lat": 37.52814,
+      "lng": 127.036425,
+      "licensedOn": "2026-05-28"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TDfHy54MZkc#청수장": {
+    "status": "ok",
+    "place": {
+      "id": "3070000-101-1984-01134",
+      "service": "general",
+      "orgCode": "3070000",
+      "name": "청수장",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 성북구 정릉로 237-2 (정릉동,(1층))",
+      "lotAddress": "서울특별시 성북구 정릉동 416-27 (1층)",
+      "lat": 37.605314,
+      "lng": 127.010783,
+      "licensedOn": "1984-12-21"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=xochKM7iJMU#부타노맥스": {
+    "status": "ok",
+    "place": {
+      "id": "3220000-101-2013-00314",
+      "service": "general",
+      "orgCode": "3220000",
+      "name": "부타노맥스",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 강남구 학동로 338, SB110호 (논현동)",
+      "lotAddress": "서울특별시 강남구 논현동 241-1 SB110호",
+      "lat": 37.516551,
+      "lng": 127.040139,
+      "licensedOn": "2013-04-24"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=xochKM7iJMU#일일향": {
+    "status": "ok",
+    "place": {
+      "id": "3220000-101-2001-23754",
+      "service": "general",
+      "orgCode": "3220000",
+      "name": "일일향",
+      "bizType": "경양식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 강남구 테헤란로83길 20 (삼성동,건영빌딩 지상1층)",
+      "lotAddress": "서울특별시 강남구 삼성동 158-3 건영빌딩 지상1층",
+      "lat": 37.508778,
+      "lng": 127.057651,
+      "licensedOn": "2001-07-03"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=xochKM7iJMU#어가세꼬시": {
+    "status": "ok",
+    "place": {
+      "id": "3030000-101-1990-02651",
+      "service": "general",
+      "orgCode": "3030000",
+      "name": "어가세꼬시",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 성동구 독서당로 285-1 (금호동4가)",
+      "lotAddress": "서울특별시 성동구 금호동4가 1095",
+      "lat": 37.547959,
+      "lng": 127.020795,
+      "licensedOn": "1990-09-14"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=xochKM7iJMU#대물섬": {
+    "status": "ok",
+    "place": {
+      "id": "3020000-101-2021-00229",
+      "service": "general",
+      "orgCode": "3020000",
+      "name": "대물섬",
+      "bizType": "중국식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 용산구 독서당로 65-11, 1층 (한남동)",
+      "lotAddress": "서울특별시 용산구 한남동 73-1",
+      "lat": 37.534048,
+      "lng": 127.008121,
+      "licensedOn": "2021-06-22"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=xochKM7iJMU#무쇠막생고기": {
+    "status": "not_found",
+    "reason": "인허가 대장에서 \"무쇠막생고기\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TFMKRkz7gkE#진미네": {
+    "status": "ok",
+    "place": {
+      "id": "3010000-101-2015-00280",
+      "service": "general",
+      "orgCode": "3010000",
+      "name": "진미네",
+      "bizType": "정종/대포집/소주방",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 중구 마른내로6길 34 (인현동2가, 1층)",
+      "lotAddress": "서울특별시 중구 인현동2가 189-26 1층",
+      "lat": 37.562718,
+      "lng": 126.995126,
+      "licensedOn": "2015-10-05"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TFMKRkz7gkE#금돼지식당": {
+    "status": "ok",
+    "place": {
+      "id": "3010000-101-2011-00372",
+      "service": "general",
+      "orgCode": "3010000",
+      "name": "금돼지 식당",
+      "bizType": "호프/통닭",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 중구 다산로 149, 1,2,3층 (신당동)",
+      "lotAddress": "서울특별시 중구 신당동 370-69 1,2,3층",
+      "lat": 37.557099,
+      "lng": 127.011671,
+      "licensedOn": "2011-12-12"
+    },
+    "checkedAt": "2026-12-19T13:42:14.713Z"
+  },
+  "https://www.youtube.com/watch?v=TFMKRkz7gkE#거대곰탕": {
+    "status": "ambiguous",
+    "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: (주)거대곰탕 해운대(부산광역시 해운대구 해운대해변로 163, 상가동 101,102호 (우동, 현대베네시티아파트), 영업/정상, 3330000-101-2026-00339) / 거대곰탕 압구정현대점(서울특별시 강남구 압구정로 165, 현대백화점본점 지하 1층 (압구정동), 영업/정상, 3220000-101-2026-00755) / (주)거대곰탕(서울특별시 서초구 사임당로 157, 릿타워 B1층 (서초동), 영업/정상, 3210000-101-2025-00254) / 거대곰탕(부산광역시 해운대구 센텀남대로 35, 신세계백화점센텀시티점 지하1층 (우동), 영업/정상, 3330000-101-2021-00151) / 거대곰탕서면점(부산광역시 부산진구 중앙대로 672, 5층 501호 (부전동), 영업/정상, 3290000-101-2019-00283)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TFMKRkz7gkE#거대갈비": {
+    "status": "ok",
+    "place": {
+      "id": "3330000-101-2013-00188",
+      "service": "general",
+      "orgCode": "3330000",
+      "name": "거대갈비",
+      "bizType": "식육(숯불구이)",
+      "status": "영업/정상",
+      "roadAddress": "부산광역시 해운대구 달맞이길 22 (중동)",
+      "lotAddress": "부산광역시 해운대구 중동 1139-4",
+      "lat": 35.161747,
+      "lng": 129.167005,
+      "licensedOn": "2013-06-13"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=xochKM7iJMU#호두까기호두과자": {
+    "status": "ok",
+    "place": {
+      "id": "3010000-101-2000-12715",
+      "service": "general",
+      "orgCode": "3010000",
+      "name": "호두까기 호두과자",
+      "bizType": "통닭(치킨)",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 중구 다산로8길 8, 1층 (신당동)",
+      "lotAddress": "서울특별시 중구 신당동 366-9",
+      "lat": 37.552861,
+      "lng": 127.009868,
+      "licensedOn": "2000-03-31"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=xochKM7iJMU#해남순대국": {
+    "status": "not_found",
+    "reason": "인허가 대장에서 \"해남순대국\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TFMKRkz7gkE#한남동한방통닭": {
+    "status": "ambiguous",
+    "reason": "후보 2곳: 한남동한방통닭(서울특별시 용산구 대사관로34길 38 (한남동,(지상1층)), 영업/정상, 3020000-101-1998-01803) / 한남동한방통닭(서울특별시 용산구 대사관로34길 12 (한남동,(지상1.2층)), 영업/정상, 3020000-101-1998-05152)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=xochKM7iJMU#약수순대국": {
+    "status": "ok",
+    "place": {
+      "id": "3010000-101-1987-10780",
+      "service": "general",
+      "orgCode": "3010000",
+      "name": "약수 순대국",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 중구 동호로7길 14, 1층 111호 (신당동, 약수역 더시티)",
+      "lotAddress": "서울특별시 중구 신당동 857 약수역 더시티",
+      "lat": 37.553198,
+      "lng": 127.010677,
+      "licensedOn": "1987-09-14"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#장원부대찌개": {
+    "status": "ambiguous",
+    "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: 장원부대찌개철판구이 성서점(대구광역시 달서구 달서대로91길 29 (호림동,(지상1층)), 영업/정상, 3470000-101-2003-00625) / 장원부대찌개철판구이(대구광역시 수성구 청수로 99 (황금동), 영업/정상, 3460000-101-2001-00250) / 장원부대찌개(대구광역시 서구 달구벌대로 1795 (내당동), 영업/정상, 3430000-101-2002-00810)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#두꺼비식당": {
+    "status": "ambiguous",
+    "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: 두꺼비식당(대구광역시 북구 공평로 135, 나동 6호 (칠성동2가), 영업/정상, 3450000-101-2026-00227) / 두꺼비식당(대구광역시 서구 통학로 81-1, 1층 (평리동), 영업/정상, 3430000-101-2025-00153) / 두꺼비식당(대구광역시 동구 아양로9길 16-10, B동 1층 (신암동), 영업/정상, 3420000-101-2024-00217) / 두꺼비식당(대구광역시 수성구 범어천로 14, 1층 (황금동), 영업/정상, 3460000-101-2011-00364) / 두꺼비식당(대구광역시 동구 아양로49길 8 (신암동), 영업/정상, 3420000-101-2010-00048)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TFMKRkz7gkE#김수사": {
+    "status": "ok",
+    "place": {
+      "id": "3210000-101-2024-00292",
+      "service": "general",
+      "orgCode": "3210000",
+      "name": "김수사 신세계 강남점",
+      "bizType": "일식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 서초구 신반포로 176, 신세계백화점 강남점 지하1층 식품관 (반포동)",
+      "lotAddress": "서울특별시 서초구 반포동 19-3 신세계백화점 강남점 지하1층 식품관",
+      "lat": 37.504364,
+      "lng": 127.003621,
+      "licensedOn": "2024-06-03"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=TFMKRkz7gkE#엉터리통닭": {
+    "status": "ok",
+    "place": {
+      "id": "3020000-101-1997-03889",
+      "service": "general",
+      "orgCode": "3020000",
+      "name": "엉터리통닭",
+      "bizType": "분식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 용산구 회나무로 38-1 (이태원동,(지상1층))",
+      "lotAddress": "서울특별시 용산구 이태원동 225-154 (지상1층)",
+      "lat": 37.539638,
+      "lng": 126.990765,
+      "licensedOn": "1997-09-06"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#극동구이": {
+    "status": "not_found",
+    "reason": "인허가 대장에서 \"극동구이\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#싱싱자연산해산물전문점": {
+    "status": "ok",
+    "place": {
+      "id": "3460000-101-2000-02462",
+      "service": "general",
+      "orgCode": "3460000",
+      "name": "싱싱자연산해산물전문점",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "대구광역시 수성구 들안로 138 (황금동)",
+      "lotAddress": "대구광역시 수성구 황금동 884-2",
+      "lat": 35.842235,
+      "lng": 128.617161,
+      "licensedOn": "2000-03-07"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#몽짬뽕": {
+    "status": "ambiguous",
+    "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: 몽짬뽕(대구광역시 달성군 현풍읍 테크노중앙대로 325-58, 1층, 영업/정상, 3480000-101-2020-00183) / 몽짬뽕 구지직영점(대구광역시 달성군 구지면 달성2차동2로 36-61, 1층, 영업/정상, 3480000-101-2019-00190) / 몽짬뽕 명덕역점(대구광역시 남구 중앙대로 261, 1층 (대명동), 영업/정상, 3440000-101-2018-00085) / 몽짬뽕 칠곡점(대구광역시 북구 동암로38길 27, 1층 (구암동), 영업/정상, 3450000-101-2017-00082) / 몽짬뽕(대구광역시 북구 대현남로2길 42, 1층 (대현동), 영업/정상, 3450000-101-2015-00145)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#우리소가든": {
+    "status": "ok",
+    "place": {
+      "id": "3460000-101-2001-00747",
+      "service": "general",
+      "orgCode": "3460000",
+      "name": "우리소가든",
+      "bizType": "식육(숯불구이)",
+      "status": "영업/정상",
+      "roadAddress": "대구광역시 수성구 청수로 91-6 (황금동)",
+      "lotAddress": "대구광역시 수성구 황금동 889-11",
+      "lat": 35.840834,
+      "lng": 128.618498,
+      "licensedOn": "2001-04-24"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#연화37": {
+    "status": "ok",
+    "place": {
+      "id": "3460000-101-2024-00381",
+      "service": "general",
+      "orgCode": "3460000",
+      "name": "연화37",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "대구광역시 수성구 동대구로 130, 1층 (황금동)",
+      "lotAddress": "대구광역시 수성구 황금동 540 1층",
+      "lat": 35.841866,
+      "lng": 128.624853,
+      "licensedOn": "2024-09-30"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#수봉반점": {
+    "status": "ok",
+    "place": {
+      "id": "3450000-101-1993-00145",
+      "service": "general",
+      "orgCode": "3450000",
+      "name": "수봉반점",
+      "bizType": "중국식",
+      "status": "영업/정상",
+      "roadAddress": "대구광역시 북구 대현남로2길 60 (대현동)",
+      "lotAddress": "대구광역시 북구 대현동 321-70",
+      "lat": 35.878063,
+      "lng": 128.606667,
+      "licensedOn": "1993-10-20"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#용무있습니까": {
+    "status": "ok",
+    "place": {
+      "id": "3130000-101-2019-00947",
+      "service": "general",
+      "orgCode": "3130000",
+      "name": "용무있습니까 상암점",
+      "bizType": "중국식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 마포구 성암로 267 (주)문화방송 지1층 B117호 (상암동)",
+      "lotAddress": "서울특별시 마포구 상암동 1603 (주)문화방송",
+      "lat": 37.581166,
+      "lng": 126.890778,
+      "licensedOn": "2019-11-20"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#모모식당": {
+    "status": "ok",
+    "place": {
+      "id": "5030000-101-1988-00005",
+      "service": "general",
+      "orgCode": "5020000",
+      "name": "모모식당",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "경상북도 포항시 남구 구룡포읍 호미로 245-31",
+      "lotAddress": "경상북도 포항시 남구 구룡포읍 구룡포리 956-9",
+      "lat": 35.991659,
+      "lng": 129.556937,
+      "licensedOn": "1988-05-20"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Lo8gth6-bIg#청도돼지국밥": {
+    "status": "ok",
+    "place": {
+      "id": "3440000-101-1995-00054",
+      "service": "general",
+      "orgCode": "3440000",
+      "name": "청도돼지국밥",
+      "bizType": "탕류(보신용)",
+      "status": "영업/정상",
+      "roadAddress": "대구광역시 남구 대봉로 65 (봉덕동)",
+      "lotAddress": "대구광역시 남구 봉덕동 948-87",
+      "lat": 35.844714,
+      "lng": 128.603792,
+      "licensedOn": "1995-02-27"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=61BocOZWRfU#팔당닭발": {
+    "status": "ok",
+    "place": {
+      "id": "3990000-101-2004-00129",
+      "service": "general",
+      "orgCode": "3990000",
+      "name": "우리집팔당닭발",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "경기도 남양주시 와부읍 경강로926번길 37, 주건축물1동 1,2층",
+      "lotAddress": "경기도 남양주시 와부읍 팔당리 789-7",
+      "lat": 37.553177,
+      "lng": 127.237012,
+      "licensedOn": "2004-03-26"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=61BocOZWRfU#황토마당": {
+    "status": "not_found",
+    "reason": "인허가 대장에서 \"황토마당\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=61BocOZWRfU#교감막국수": {
+    "status": "ok",
+    "place": {
+      "id": "3990000-101-2007-00472",
+      "service": "general",
+      "orgCode": "3990000",
+      "name": "교감막국수",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "경기도 남양주시 와부읍 수레로 162 (1252-20)",
+      "lotAddress": "경기도 남양주시 와부읍 월문리 1252-19 1252-20",
+      "lat": 37.594741,
+      "lng": 127.226117,
+      "licensedOn": "2007-11-20"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Q7ow7ubfQfY#보은집": {
+    "status": "ok",
+    "place": {
+      "id": "4540000-101-1988-00018",
+      "service": "general",
+      "orgCode": "4540000",
+      "name": "보은집",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "충청남도 논산시 연무읍 감바위로30번길 6",
+      "lotAddress": "충청남도 논산시 연무읍 양지리 535-53",
+      "lat": 36.122232,
+      "lng": 127.129395,
+      "licensedOn": "1988-06-01"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=61BocOZWRfU#명랑식당": {
+    "status": "ok",
+    "place": {
+      "id": "3210000-101-1985-04391",
+      "service": "general",
+      "orgCode": "3210000",
+      "name": "명랑식당",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 서초구 방배중앙로25길 38 (방배동)",
+      "lotAddress": "서울특별시 서초구 방배동 766-34",
+      "lat": 37.49405,
+      "lng": 126.983972,
+      "licensedOn": "1985-05-16"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Q7ow7ubfQfY#싱글벙글복어": {
+    "status": "ambiguous",
+    "reason": "후보 5곳: 싱글벙글복어구미문성점(경상북도 구미시 고아읍 문성9길 42-34, 주1동 1층, 영업/정상, 5080000-101-2022-00079) / 싱글벙글복어옥계점(경상북도 구미시 산호대로30길 8-8 (옥계동), 영업/정상, 5080000-101-2006-00293) / 싱글벙글복어상모직영점(경상북도 구미시 상사서로 108 (상모동), 영업/정상, 5080000-101-2006-00101) / 싱글벙글복어(경상북도 구미시 인동26길 11 (진평동,외2필지(지번확정)), 영업/정상, 5080000-101-2002-00178) / 싱글벙글복어형곡점(경상북도 구미시 신시로7길 25 (형곡동), 영업/정상, 5080000-101-1999-00409)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=kNX8xOSCCXY#패션5": {
+    "status": "ok",
+    "place": {
+      "id": "3020000-101-2020-00411",
+      "service": "general",
+      "orgCode": "3020000",
+      "name": "패션5테라스",
+      "bizType": "기타",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 용산구 이태원로 272, SPC빌딩 지1층 (한남동)",
+      "lotAddress": "서울특별시 용산구 한남동 729-74 SPC빌딩",
+      "lat": 37.538788,
+      "lng": 127.002008,
+      "licensedOn": "2020-10-27"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Q7ow7ubfQfY#면서울": {
+    "status": "ok",
+    "place": {
+      "id": "3220000-101-2022-01429",
+      "service": "general",
+      "orgCode": "3220000",
+      "name": "면서울",
+      "bizType": "외국음식전문점(인도,태국등)",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 강남구 선릉로 805, W빌딩 지상1층 (신사동)",
+      "lotAddress": "서울특별시 강남구 신사동 666-8 W빌딩",
+      "lat": 37.524166,
+      "lng": 127.039068,
+      "licensedOn": "2022-12-05"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=3DBPGCHjPDM#합정옥": {
+    "status": "ok",
+    "place": {
+      "id": "3130000-101-2015-00930",
+      "service": "general",
+      "orgCode": "3130000",
+      "name": "합정옥",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 마포구 양화로1길 21, 2층 (합정동)",
+      "lotAddress": "서울특별시 마포구 합정동 392-3 2층",
+      "lat": 37.549534,
+      "lng": 126.910347,
+      "licensedOn": "2015-12-08"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=61BocOZWRfU#기와집순두부조안본점": {
+    "status": "ok",
+    "place": {
+      "id": "3990000-101-1988-00001",
+      "service": "general",
+      "orgCode": "3990000",
+      "name": "기와집순두부",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "경기도 남양주시 조안면 북한강로 133",
+      "lotAddress": "경기도 남양주시 조안면 조안리 169-3",
+      "lat": 37.537284,
+      "lng": 127.302421,
+      "licensedOn": "1988-05-09"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=3DBPGCHjPDM#리북방": {
+    "status": "ok",
+    "place": {
+      "id": "3130000-101-2021-00954",
+      "service": "general",
+      "orgCode": "3130000",
+      "name": "(주)리북방마포",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 마포구 마포대로1길 16, A&D빌딩 2층 (용강동)",
+      "lotAddress": "서울특별시 마포구 용강동 50-16 A&D빌딩",
+      "lat": 37.539744,
+      "lng": 126.943141,
+      "licensedOn": "2021-11-17"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=3DBPGCHjPDM#신림순대": {
+    "status": "ok",
+    "place": {
+      "id": "3020000-101-2001-07949",
+      "service": "general",
+      "orgCode": "3020000",
+      "name": "신림순대곱창볶음",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 용산구 한강대로62길 26 (한강로1가,(지상1층))",
+      "lotAddress": "서울특별시 용산구 한강로1가 231-23 (지상1층)",
+      "lat": 37.533826,
+      "lng": 126.973296,
+      "licensedOn": "2001-07-02"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=Q7ow7ubfQfY#의정부부대찌개": {
+    "status": "ok",
+    "place": {
+      "id": "3130000-101-2003-00364",
+      "service": "general",
+      "orgCode": "3130000",
+      "name": "의정부부대찌개",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 마포구 월드컵로14길 33, 엘림하우스 1층 (서교동)",
+      "lotAddress": "서울특별시 마포구 서교동 473-8 엘림하우스",
+      "lat": 37.556453,
+      "lng": 126.912257,
+      "licensedOn": "2003-06-30"
+    },
+    "checkedAt": "2026-12-19T13:42:14.713Z"
+  },
+  "https://www.youtube.com/watch?v=3DBPGCHjPDM#이화찹쌀순대": {
+    "status": "ok",
+    "place": {
+      "id": "3530000-101-2001-00595",
+      "service": "general",
+      "orgCode": "3530000",
+      "name": "이화찹쌀순대",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "인천광역시 남동구 장승로 88 (만수동)",
+      "lotAddress": "인천광역시 남동구 만수동 608-3",
+      "lat": 37.446248,
+      "lng": 126.742658,
+      "licensedOn": "2001-02-10"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=3DBPGCHjPDM#귀빈순대국": {
+    "status": "not_found",
+    "reason": "인허가 대장에서 \"귀빈순대국\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=EaM2F7KhTgQ#광산나주곰탕": {
+    "status": "ok",
+    "place": {
+      "id": "5825000-101-1989-00018",
+      "service": "general",
+      "orgCode": "5825000",
+      "name": "광산나주곰탕",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "전남광주통합특별시 광산구 상무대로 232, 1층 (송정동)",
+      "lotAddress": "전남광주통합특별시 광산구 송정동 1003-141 (1층)",
+      "lat": 35.139607,
+      "lng": 126.793176,
+      "licensedOn": "1989-10-23"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=EaM2F7KhTgQ#옥수해천탕": {
+    "status": "ok",
+    "place": {
+      "id": "3030000-101-1999-06139",
+      "service": "general",
+      "orgCode": "3030000",
+      "name": "삼원옥수해천탕",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 성동구 독서당로 160, 상가동 1층 103,104호 (옥수동, 한남하이츠아파트)",
+      "lotAddress": "서울특별시 성동구 옥수동 220-1 한남하이츠상가103,104호",
+      "lat": 37.539739,
+      "lng": 127.014158,
+      "licensedOn": "1999-07-31"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=EaM2F7KhTgQ#남산광어": {
+    "status": "not_found",
+    "reason": "인허가 대장에서 \"남산광어\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=EaM2F7KhTgQ#평양집": {
+    "status": "ok",
+    "place": {
+      "id": "3020000-101-1977-06954",
+      "service": "general",
+      "orgCode": "3020000",
+      "name": "평양집",
+      "bizType": "식육(숯불구이)",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 용산구 한강대로 188 (한강로1가,137-1(지상1,2층))",
+      "lotAddress": "서울특별시 용산구 한강로1가 133-2 137-1(지상1,2층)",
+      "lat": 37.534957,
+      "lng": 126.974016,
+      "licensedOn": "1977-10-20"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=EaM2F7KhTgQ#스시사카바무키": {
+    "status": "ok",
+    "place": {
+      "id": "3210000-101-2026-00281",
+      "service": "general",
+      "orgCode": "3210000",
+      "name": "스시 사카바 무키",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 서초구 효령로27길 20, 1층 (방배동)",
+      "lotAddress": "서울특별시 서초구 방배동 913-8",
+      "lat": 37.481779,
+      "lng": 126.995157,
+      "licensedOn": "2026-06-17"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=EaM2F7KhTgQ#춘추": {
+    "status": "ok",
+    "place": {
+      "id": "3020000-101-2012-00012",
+      "service": "general",
+      "orgCode": "3020000",
+      "name": "춘추",
+      "bizType": "경양식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 용산구 대사관로 52 (한남동, 653-1 지상2층)",
+      "lotAddress": "서울특별시 용산구 한남동 653-1 (지상2층)",
+      "lat": 37.533282,
+      "lng": 127.003854,
+      "licensedOn": "2012-01-19"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#왓쇼이켄": {
+    "status": "ok",
+    "place": {
+      "id": "3220000-101-2023-00267",
+      "service": "general",
+      "orgCode": "3220000",
+      "name": "왓쇼이켄",
+      "bizType": "일식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 강남구 테헤란로4길 46, 지하1층 비120,비121호 (역삼동, 쌍용플래티넘밸류)",
+      "lotAddress": "서울특별시 강남구 역삼동 826-37 쌍용플래티넘밸류",
+      "lat": 37.4954,
+      "lng": 127.030406,
+      "licensedOn": "2023-03-03"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#김밥이랑강정이": {
+    "status": "ok",
+    "place": {
+      "id": "3810000-101-2021-00122",
+      "service": "general",
+      "orgCode": "3780000",
+      "name": "김밥이랑 강정이",
+      "bizType": "분식",
+      "status": "영업/정상",
+      "roadAddress": "경기도 성남시 분당구 운중로 140, 메트로골드 1층 101호,102호일부호 (운중동)",
+      "lotAddress": "경기도 성남시 분당구 운중동 941 메트로골드 1층 101호,102호일부",
+      "lat": 37.391242,
+      "lng": 127.078535,
+      "licensedOn": "2021-03-30"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#장터한우촌": {
+    "status": "not_found",
+    "reason": "인허가 대장에서 \"장터한우촌\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#남대문진주집": {
+    "status": "ok",
+    "place": {
+      "id": "3220000-101-2025-00990",
+      "service": "general",
+      "orgCode": "3220000",
+      "name": "남대문 진주집",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 강남구 선릉로 604, 1층 101호 (삼성동, 호산프라자)",
+      "lotAddress": "서울특별시 강남구 삼성동 37 호산프라자",
+      "lat": 37.51096,
+      "lng": 127.043967,
+      "licensedOn": "2025-08-27"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#우대포": {
+    "status": "ok",
+    "place": {
+      "id": "3810000-101-2023-00529",
+      "service": "general",
+      "orgCode": "3780000",
+      "name": "우대포 판교직영점",
+      "bizType": "식육(숯불구이)",
+      "status": "영업/정상",
+      "roadAddress": "경기도 성남시 분당구 운중로 141, 1층 101 일부호 (운중동)",
+      "lotAddress": "경기도 성남시 분당구 운중동 967 1층 101 일부호",
+      "lat": 37.391868,
+      "lng": 127.078936,
+      "licensedOn": "2023-11-07"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#진순자김밥": {
+    "status": "ambiguous",
+    "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: 봉천동진순자김밥일곡점(전남광주통합특별시 북구 설죽로 517-6, 1층 (일곡동), 영업/정상, 5820000-101-2023-00271) / 봉천동진순자김밥(전남광주통합특별시 북구 첨단연신로133번길 3 (신용동, 218동 105호), 영업/정상, 5820000-101-2015-00130) / 봉천동진순자김밥(짱아찌)(전남광주통합특별시 북구 북문대로 101-9, 1층 (운암동), 영업/정상, 5820000-101-2007-00235)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#누나네연탄구이": {
+    "status": "ok",
+    "place": {
+      "id": "5810000-101-2001-00396",
+      "service": "general",
+      "orgCode": "5810000",
+      "name": "누나네연탄구이",
+      "bizType": "호프/통닭",
+      "status": "영업/정상",
+      "roadAddress": "전남광주통합특별시 서구 상무대로 797-1 (치평동,(일층))",
+      "lotAddress": "전남광주통합특별시 서구 치평동 266-9 (일층)",
+      "lat": 35.147632,
+      "lng": 126.849867,
+      "licensedOn": "2001-07-24"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#산약초백숙": {
+    "status": "ok",
+    "place": {
+      "id": "3030000-101-2015-00072",
+      "service": "general",
+      "orgCode": "3030000",
+      "name": "산약초 백숙",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 성동구 성덕정13길 4, 1층 (성수동2가)",
+      "lotAddress": "서울특별시 성동구 성수동2가 339-125",
+      "lat": 37.538097,
+      "lng": 127.053399,
+      "licensedOn": "2015-03-31"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#아저씨대구탕": {
+    "status": "ok",
+    "place": {
+      "id": "3330000-101-2013-00143",
+      "service": "general",
+      "orgCode": "3330000",
+      "name": "아저씨대구탕",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "부산광역시 해운대구 달맞이길62번가길 31 (중동)",
+      "lotAddress": "부산광역시 해운대구 중동 964 마린하우스",
+      "lat": 35.158654,
+      "lng": 129.171614,
+      "licensedOn": "2013-05-13"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#섬진강다슬기수제비": {
+    "status": "ok",
+    "place": {
+      "id": "5810000-101-2007-00221",
+      "service": "general",
+      "orgCode": "5810000",
+      "name": "섬진강다슬기수제비",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "전남광주통합특별시 서구 계수로 71, 1층 (쌍촌동)",
+      "lotAddress": "전남광주통합특별시 서구 쌍촌동 1325-8 (1층)",
+      "lat": 35.160427,
+      "lng": 126.858485,
+      "licensedOn": "2007-09-04"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#오향가": {
+    "status": "ok",
+    "place": {
+      "id": "3230000-101-2007-00358",
+      "service": "general",
+      "orgCode": "3230000",
+      "name": "오향가",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 송파구 송이로 106, 지상1층 (가락동)",
+      "lotAddress": "서울특별시 송파구 가락동 73-2 지상1층",
+      "lat": 37.496767,
+      "lng": 127.121423,
+      "licensedOn": "2007-09-27"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#태극당": {
+    "status": "ok",
+    "place": {
+      "id": "3010000-104-2024-00064",
+      "service": "rest",
+      "orgCode": "3010000",
+      "name": "태극당 서울역광장점",
+      "bizType": "커피숍",
+      "status": "영업/정상",
+      "roadAddress": "서울특별시 중구 한강대로 405, 경부고속철도서울민자역사 1층 (봉래동2가)",
+      "lotAddress": "서울특별시 중구 봉래동2가 122-11 경부고속철도서울민자역사",
+      "lat": 37.556031,
+      "lng": 126.969436,
+      "licensedOn": "2024-02-27"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=e4EU-w_r67A#백제추어탕": {
+    "status": "ok",
+    "place": {
+      "id": "4181000-101-1994-00254",
+      "service": "general",
+      "orgCode": "4181000",
+      "name": "백제추어탕",
+      "bizType": "한식",
+      "status": "영업/정상",
+      "roadAddress": "강원특별자치도 춘천시 행촌로 55-6 (퇴계동)",
+      "lotAddress": "강원특별자치도 춘천시 퇴계동 593-15",
+      "lat": 37.861714,
+      "lng": 127.725721,
+      "licensedOn": "1994-11-04"
+    },
+    "checkedAt": "2026-12-19T13:40:12.491Z"
+  },
+  "https://www.youtube.com/watch?v=EaM2F7KhTgQ#한남부대찌개": {
+    "status": "not_found",
+    "reason": "인허가 대장에서 \"한남부대찌개\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "checkedAt": "2026-12-19T13:40:12.491Z"
   }
 }

@@ -99,13 +99,6 @@
   },
   {
     "kind": "geocode",
-    "key": "https://www.youtube.com/watch?v=tHayPKxE7t0#은행나무",
-    "reason": "인허가 대장에 좌표가 없음. overrides의 pin에 lat·lng를 적으면 확정됨: 은행나무(전남광주통합특별시 강진군 강진읍 영랑로4길 30, 영업/정상, 5865000-101-1989-00001)",
-    "url": "https://www.youtube.com/watch?v=tHayPKxE7t0",
-    "detail": "은행나무 / 전남 강진군"
-  },
-  {
-    "kind": "geocode",
     "key": "https://www.youtube.com/watch?v=glnsdmR_xTc#함경도찹쌀순대",
     "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: (주)함경도 찹쌀순대(서울특별시 송파구 송파대로28길 32, 올림피아오피스텔 1층 4-1호,5호 (가락동), 영업/정상, 3230000-101-2007-00293) / 함경도찹쌀순대(서울특별시 구로구 경인로53길 15, 중앙유통단지 판매(편익시설)동 지1층 B27-06호 (구로동), 영업/정상, 3160000-101-2024-00196) / 함경도찹쌀순대(경상남도 김해시 가락로 114 (서상동), 영업/정상, 5350000-101-2014-00528) / (주)함경도찹쌀순대(서울특별시 송파구 송파대로28길 32, 101,102,103,105-1,213,214,215호 (가락동, 현진올림피아OP), 영업/정상, 3230000-101-2001-17173)",
     "url": "https://www.youtube.com/watch?v=glnsdmR_xTc",
@@ -397,5 +390,124 @@
     "reason": "인허가 대장에서 \"머시기쪽갈비\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
     "url": "https://www.youtube.com/watch?v=FvdVk9b8jpc",
     "detail": "머시기쪽갈비 / 서울 관악구 신림동"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=TDfHy54MZkc#청실홍실",
+    "reason": "인허가 대장에서 \"청실홍실\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "url": "https://www.youtube.com/watch?v=TDfHy54MZkc",
+    "detail": "청실홍실 / 인천 중구 신포동"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=TDfHy54MZkc#미산민박식당",
+    "reason": "인허가 대장에 영업 중인 기록이 없음: 미산민박식당(강원특별자치도 인제군 상남면 내린천로 2076, 폐업 2024-07-02, 4331000-101-1997-00032)",
+    "url": "https://www.youtube.com/watch?v=TDfHy54MZkc",
+    "detail": "미산민박식당 / 강원 인제군"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=xochKM7iJMU#무쇠막생고기",
+    "reason": "인허가 대장에서 \"무쇠막생고기\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "url": "https://www.youtube.com/watch?v=xochKM7iJMU",
+    "detail": "무쇠막생고기 / 서울 성동구 금호동"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=xochKM7iJMU#해남순대국",
+    "reason": "인허가 대장에서 \"해남순대국\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "url": "https://www.youtube.com/watch?v=xochKM7iJMU",
+    "detail": "해남순대국 / 서울 중구 약수동"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=TFMKRkz7gkE#거대곰탕",
+    "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: (주)거대곰탕 해운대(부산광역시 해운대구 해운대해변로 163, 상가동 101,102호 (우동, 현대베네시티아파트), 영업/정상, 3330000-101-2026-00339) / 거대곰탕 압구정현대점(서울특별시 강남구 압구정로 165, 현대백화점본점 지하 1층 (압구정동), 영업/정상, 3220000-101-2026-00755) / (주)거대곰탕(서울특별시 서초구 사임당로 157, 릿타워 B1층 (서초동), 영업/정상, 3210000-101-2025-00254) / 거대곰탕(부산광역시 해운대구 센텀남대로 35, 신세계백화점센텀시티점 지하1층 (우동), 영업/정상, 3330000-101-2021-00151) / 거대곰탕서면점(부산광역시 부산진구 중앙대로 672, 5층 501호 (부전동), 영업/정상, 3290000-101-2019-00283)",
+    "url": "https://www.youtube.com/watch?v=TFMKRkz7gkE",
+    "detail": "거대곰탕 / "
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=TFMKRkz7gkE#한남동한방통닭",
+    "reason": "후보 2곳: 한남동한방통닭(서울특별시 용산구 대사관로34길 38 (한남동,(지상1층)), 영업/정상, 3020000-101-1998-01803) / 한남동한방통닭(서울특별시 용산구 대사관로34길 12 (한남동,(지상1.2층)), 영업/정상, 3020000-101-1998-05152)",
+    "url": "https://www.youtube.com/watch?v=TFMKRkz7gkE",
+    "detail": "한남동한방통닭 / 서울 용산구 한남동"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=Lo8gth6-bIg#장원부대찌개",
+    "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: 장원부대찌개철판구이 성서점(대구광역시 달서구 달서대로91길 29 (호림동,(지상1층)), 영업/정상, 3470000-101-2003-00625) / 장원부대찌개철판구이(대구광역시 수성구 청수로 99 (황금동), 영업/정상, 3460000-101-2001-00250) / 장원부대찌개(대구광역시 서구 달구벌대로 1795 (내당동), 영업/정상, 3430000-101-2002-00810)",
+    "url": "https://www.youtube.com/watch?v=Lo8gth6-bIg",
+    "detail": "장원부대찌개 / 대구"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=Lo8gth6-bIg#두꺼비식당",
+    "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: 두꺼비식당(대구광역시 북구 공평로 135, 나동 6호 (칠성동2가), 영업/정상, 3450000-101-2026-00227) / 두꺼비식당(대구광역시 서구 통학로 81-1, 1층 (평리동), 영업/정상, 3430000-101-2025-00153) / 두꺼비식당(대구광역시 동구 아양로9길 16-10, B동 1층 (신암동), 영업/정상, 3420000-101-2024-00217) / 두꺼비식당(대구광역시 수성구 범어천로 14, 1층 (황금동), 영업/정상, 3460000-101-2011-00364) / 두꺼비식당(대구광역시 동구 아양로49길 8 (신암동), 영업/정상, 3420000-101-2010-00048)",
+    "url": "https://www.youtube.com/watch?v=Lo8gth6-bIg",
+    "detail": "두꺼비식당 / 대구"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=Lo8gth6-bIg#극동구이",
+    "reason": "인허가 대장에서 \"극동구이\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "url": "https://www.youtube.com/watch?v=Lo8gth6-bIg",
+    "detail": "극동구이 / 대구"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=Lo8gth6-bIg#몽짬뽕",
+    "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: 몽짬뽕(대구광역시 달성군 현풍읍 테크노중앙대로 325-58, 1층, 영업/정상, 3480000-101-2020-00183) / 몽짬뽕 구지직영점(대구광역시 달성군 구지면 달성2차동2로 36-61, 1층, 영업/정상, 3480000-101-2019-00190) / 몽짬뽕 명덕역점(대구광역시 남구 중앙대로 261, 1층 (대명동), 영업/정상, 3440000-101-2018-00085) / 몽짬뽕 칠곡점(대구광역시 북구 동암로38길 27, 1층 (구암동), 영업/정상, 3450000-101-2017-00082) / 몽짬뽕(대구광역시 북구 대현남로2길 42, 1층 (대현동), 영업/정상, 3450000-101-2015-00145)",
+    "url": "https://www.youtube.com/watch?v=Lo8gth6-bIg",
+    "detail": "몽짬뽕 / 대구"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=61BocOZWRfU#황토마당",
+    "reason": "인허가 대장에서 \"황토마당\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "url": "https://www.youtube.com/watch?v=61BocOZWRfU",
+    "detail": "황토마당 / 서울 용산구"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=Q7ow7ubfQfY#싱글벙글복어",
+    "reason": "후보 5곳: 싱글벙글복어구미문성점(경상북도 구미시 고아읍 문성9길 42-34, 주1동 1층, 영업/정상, 5080000-101-2022-00079) / 싱글벙글복어옥계점(경상북도 구미시 산호대로30길 8-8 (옥계동), 영업/정상, 5080000-101-2006-00293) / 싱글벙글복어상모직영점(경상북도 구미시 상사서로 108 (상모동), 영업/정상, 5080000-101-2006-00101) / 싱글벙글복어(경상북도 구미시 인동26길 11 (진평동,외2필지(지번확정)), 영업/정상, 5080000-101-2002-00178) / 싱글벙글복어형곡점(경상북도 구미시 신시로7길 25 (형곡동), 영업/정상, 5080000-101-1999-00409)",
+    "url": "https://www.youtube.com/watch?v=Q7ow7ubfQfY",
+    "detail": "싱글벙글복어 / 경북 구미시"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=3DBPGCHjPDM#귀빈순대국",
+    "reason": "인허가 대장에서 \"귀빈순대국\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "url": "https://www.youtube.com/watch?v=3DBPGCHjPDM",
+    "detail": "귀빈순대국 / 서울 금천구 독산동"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=EaM2F7KhTgQ#남산광어",
+    "reason": "인허가 대장에서 \"남산광어\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "url": "https://www.youtube.com/watch?v=EaM2F7KhTgQ",
+    "detail": "남산광어 / 서울 용산구 이태원"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=EaM2F7KhTgQ#한남부대찌개",
+    "reason": "인허가 대장에서 \"한남부대찌개\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "url": "https://www.youtube.com/watch?v=EaM2F7KhTgQ",
+    "detail": "한남부대찌개 / 서울 용산구 한남동"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=e4EU-w_r67A#장터한우촌",
+    "reason": "인허가 대장에서 \"장터한우촌\"을 찾지 못함 (간판과 등록 상호가 다를 수 있음)",
+    "url": "https://www.youtube.com/watch?v=e4EU-w_r67A",
+    "detail": "장터한우촌 / 서울 남성역 인근"
+  },
+  {
+    "kind": "geocode",
+    "key": "https://www.youtube.com/watch?v=e4EU-w_r67A#진순자김밥",
+    "reason": "영상에 지역 근거가 없어 확정하지 않음. 후보: 봉천동진순자김밥일곡점(전남광주통합특별시 북구 설죽로 517-6, 1층 (일곡동), 영업/정상, 5820000-101-2023-00271) / 봉천동진순자김밥(전남광주통합특별시 북구 첨단연신로133번길 3 (신용동, 218동 105호), 영업/정상, 5820000-101-2015-00130) / 봉천동진순자김밥(짱아찌)(전남광주통합특별시 북구 북문대로 101-9, 1층 (운암동), 영업/정상, 5820000-101-2007-00235)",
+    "url": "https://www.youtube.com/watch?v=e4EU-w_r67A",
+    "detail": "진순자김밥 / 광주"
   }
 ]

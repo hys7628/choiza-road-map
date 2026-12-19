@@ -128,7 +128,7 @@ type ClosedRestaurant = Restaurant & {
 | 로컬콜링 | 7 | 일부 | `00:41 📍 상호, 상호`, `📍 상호 https://naver.me/…` (관광지 섞임) |
 | 최자로드 시즌1~8 | 약 110 | 거의 없음 | 지역·음식 해시태그만 (`#막국수 #을지로`) |
 | 최자맛집 (쇼츠) | 68 | 일부 | 제목이 상호이고 설명란 첫 줄도 같은 상호(`하동진` / `하동진\n시큰달큰한…`). 나머지는 제목·자막에만 |
-| 배부른 소리 (토크) | 11 | 없음 | — |
+| 배부른 소리 (토크) | 11 | 없음 | 출연자가 말로 추천. 자막으로 조사 (3-1) |
 
 - **설명란만으로는 시즌1~8과 쇼츠의 가게를 찾을 수 없다.** 이 영상들은 조사해서 `data/research.json`으로 채운다 (아래 3-1).
 - 영상 챕터(시즌8은 `00:34 모래내 시장 닭내장집 소개`처럼 상호가 나옴)와 자동 생성 자막이 가장 확실한 근거다. 외부 블로그·리뷰 사이트의 "최자로드" 태그는 회차를 특정하지 못하므로 단독 근거로 쓰지 않는다.
@@ -161,6 +161,9 @@ type ClosedRestaurant = Restaurant & {
 - 챕터에서 등장 시점을 찾았으면 `timestampSec`에 넣는다 (지도 카드의 "영상 보기"가 그 시점으로 열림).
 - 자막은 브라우저에서 영상의 "스크립트 표시" 패널로 읽는다 (조사할 때만. 파이프라인은 자막을 받지 않는다). 시즌1~4는 영어 자막이 기본이라 `a place called …` 같은 줄에 상호가 나오고, 시즌4~7 한국어 자동 자막은 인식 품질이 낮아 상호를 알아보기 어렵다.
 - 지역을 모르면 `region`을 빈 문자열로 둔다. 장소 확정에서 지역 근거가 없어 review-queue로 가며, 사람이 overrides의 pin으로 확정한다.
+- **토크 시리즈(배부른 소리)**: 출연자가 좋아한다·추천한다·다녀왔다고 이름을 말한 국내 가게도 넣는다. 본인 사업 소개뿐이거나 지점을 알 수 없는 곳은 뺀다. 쇼츠의 화면 자막에 상호가 나오는 경우가 많으니 음성 자막이 깨지면 쇼츠로 확인한다.
+- 본편의 클립(쇼츠)은 `{ videoId, notFound: true, note: "… 본편의 클립" }`으로 표시해 research-todo에서 뺀다.
+- 등록 지점이 다르게 잡히면(예: 태극당) exclude하거나 pin으로 고친다.
 - `sources`가 비어 있으면 후보로 쓰지 않고 review-queue로 간다. `region`은 장소 확정의 지역 근거로 쓰인다.
 - 파이프라인은 설명란·조사 어디에도 없는 영상을 `data/research-todo.json`에 적는다. 새 회차가 이 파일에 쌓이면 조사해서 research.json에 추가한다.
 
@@ -215,7 +218,8 @@ type ClosedRestaurant = Restaurant & {
 
 - 매일 KST 04:00 (cron `0 19 * * *` UTC) + 수동 실행(`workflow_dispatch`). main에 코드를 push하면 수집 없이 빌드·배포만.
 - 순서: `npm run pipeline -- --strict` → `data/` 변경이 있으면 커밋 → lint·test → `npm run build` → GitHub Pages 배포.
-- 처음 한 번: 저장소 Settings → Pages → Source를 "GitHub Actions"로, Secrets에 위 키를 등록.
+- 저장소: https://github.com/hys7628/choiza-road-map (공개), 주소: https://hys7628.github.io/choiza-road-map/ . Pages Source는 "GitHub Actions"로 설정됨. Secrets에 위 키가 있어야 하고, 카카오 JavaScript SDK 도메인에 `https://hys7628.github.io`를 등록해야 지도가 나온다.
+- 자동 수집이 data/를 커밋하므로 로컬에서 작업하기 전에 `git pull`부터 한다.
 - 커밋 메시지에 추가·폐업·검토 대기 건수를 요약한다.
 - 파이프라인이 실패하면 데이터를 커밋하지 않고 기존 배포를 유지한다.
 
