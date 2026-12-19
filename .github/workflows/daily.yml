@@ -1,0 +1,78 @@
+# 매일 KST 04:00: 새 회차 수집 → 장소 확정 → 영업 점검 → data/ 커밋 → 빌드 → GitHub Pages 배포
+# 저장소 Settings → Pages → Source를 "GitHub Actions"로 설정하고, Secrets에 .env.example의 키를 등록할 것.
+# 파이프라인이 실패하면 커밋·배포를 하지 않아 기존 지도가 그대로 유지된다.
+
+name: daily
+
+on:
+  schedule:
+    - cron: '0 19 * * *' # UTC 19:00 = KST 04:00
+  workflow_dispatch:
+  push:
+    branches: [main] # 코드 변경 시에는 수집 없이 빌드·배포만
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: 수집·점검 파이프라인
+        if: github.event_name != 'push'
+        run: npm run pipeline -- --strict
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+          GOOGLE_CSE_API_KEY: ${{ secrets.GOOGLE_CSE_API_KEY }}
+          GOOGLE_CSE_ID: ${{ secrets.GOOGLE_CSE_ID }}
+          INSTAGRAM_HANDLE: ${{ secrets.INSTAGRAM_HANDLE }}
+
+      - name: 데이터 변경 커밋
+        if: github.event_name != 'push'
+        run: |
+          if git diff --quiet -- data/; then
+            echo "데이터 변경 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "data: $(cat .pipeline-summary)"
+          git push
+
+      - run: npm run lint
+      - run: npm test
+
+      - run: npm run build
+        env:
+          VITE_KAKAO_JS_KEY: ${{ secrets.VITE_KAKAO_JS_KEY }}
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
