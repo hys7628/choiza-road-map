@@ -1,6 +1,6 @@
 # 최자로드 맛집 지도
 
-최자로드에 소개된 **국내** 음식점을 전부 모아 카카오맵 위에 보여주는 개인용 웹페이지.
+최자로드에 소개된 **국내** 음식점을 전부 모아 장난감 도시 같은 3D 지도 위에 보여주는 개인용 웹페이지.
 매일 자동으로 새 회차를 반영하고, 폐업한 가게는 지도에서 뺀다.
 
 ## 확정된 요구사항
@@ -8,7 +8,7 @@
 | 항목 | 결정 |
 |---|---|
 | 결과물 | 직접 만든 웹페이지 (지도 + 목록 + 필터) |
-| 지도 | 카카오맵 (JavaScript SDK)은 화면 표시에만. 상호·주소·좌표·영업상태는 행정안전부 인허가 API(공공데이터포털, 무료) |
+| 지도 | 미니어처 도시 스타일의 3D 지도: MapLibre GL + OpenFreeMap 타일(OpenStreetMap, 무료·키 없음) + three.js. 카카오맵은 기울기·3D·색 변경이 안 돼 화면 표시에서 뺐고, 검색·길찾기 링크로만 쓴다. 상호·주소·좌표·영업상태는 행정안전부 인허가 API(공공데이터포털, 무료) |
 | 웹 기술 | React + Vite + TypeScript |
 | 수집 스크립트 | TypeScript (Node, `tsx`로 실행). 웹과 같은 언어·같은 타입 정의 사용 |
 | 데이터 출처 | ① YouTube Data API: 최자로드 영상 제목·설명란 (주 출처) ② 구글 검색 결과에 보이는 최자 인스타그램 게시글 미리보기 (보조 출처) |
@@ -34,8 +34,8 @@
 ├─ .env.example            # 필요한 키 목록 (값 없이)
 ├─ src/                    # React 웹앱
 │  ├─ App.tsx              # data/restaurants.json을 번들에 포함해 읽음
-│  ├─ components/          # MapView, FilterBar, RestaurantList, RestaurantCard
-│  ├─ lib/kakao.ts         # 카카오맵 SDK 로더 + 쓰는 부분만의 타입
+│  ├─ components/          # MapView(따로 불러옴), FilterBar, RestaurantList, RestaurantCard
+│  ├─ lib/diorama/         # 3D 지도: style(바탕 지도), tiles(타일 읽기), plan(무엇을 어디에 놓을지), models(모형), layer(three.js 레이어), icons(멀리서 볼 때 아이콘), geo(계산), theme(색)
 │  ├─ lib/filters.ts       # 필터·선택지 계산, 유튜브/카카오 링크 (순수 함수)
 │  └─ types.ts             # 웹·스크립트 공용 타입 (data/*.json 형태)
 ├─ scripts/                # 데이터 파이프라인 (tsx로 실행)
@@ -195,8 +195,12 @@ type ClosedRestaurant = Restaurant & {
 
 ## 웹앱
 
-- `data/restaurants.json`을 빌드 시 번들에 포함하거나 정적 파일로 읽는다. 런타임에 외부 API(카카오 지도 SDK 제외)를 부르지 않는다.
-- 카카오맵 마커 + 클러스터러. 마커 클릭 시 카드: 상호, 음식 종류, 주소, 등장 회차 목록, "영상 보기"(`https://youtu.be/{videoId}?t={timestampSec}`), 카카오맵 검색·길찾기 링크(API 없이 URL만 사용).
+- `data/restaurants.json`을 빌드 시 번들에 포함하거나 정적 파일로 읽는다. 런타임에 부르는 외부 주소는 지도 타일·글꼴(`tiles.openfreemap.org`)뿐이다.
+- 배율 15.6(`TOY_ZOOM`)을 기준으로 멀면 미니어처 아이콘 + 묶음, 가까우면 3D 거리(건물·나무·차·사람)를 보여준다. 가게가 든 건물에는 음식 종류 색의 차양과 과녁 간판을 단다.
+- 도로·건물 위치는 OpenStreetMap 그대로다. 단, 건물 데이터가 드문 동네는 장난감 집으로 채우고 높은 건물은 낮춰 그린다(`plan.ts`, `toyHeight`). 나무·차·사람은 장식이며, 같은 자리에는 항상 같은 것이 나와야 한다(좌표로 만든 난수).
+- 지도 출처 표기(OpenFreeMap, OpenMapTiles, OpenStreetMap)는 지우지 않는다.
+- 움직임·속도는 브라우저 패널이 화면에 보이는 상태에서만 잰다. 가려져 있으면 프레임이 멈춘다.
+- 가게 클릭 시 카드: 상호, 음식 종류, 주소, 등장 회차 목록, "영상 보기"(`https://youtu.be/{videoId}?t={timestampSec}`), 카카오맵 검색·길찾기 링크(API 없이 URL만 사용).
 - 필터: 지역(시·도 → 시·군·구), 음식 종류. 필터 결과가 지도와 목록에 동시에 반영.
 - 모바일에서 맛집 가는 길에 여는 용도가 주력이므로 모바일 레이아웃을 우선한다.
 - UI 문구는 한국어.
@@ -209,16 +213,15 @@ type ClosedRestaurant = Restaurant & {
 | `INSTAGRAM_HANDLE` | 인스타 검색 대상 계정 (@ 없이) | GitHub Secrets / 로컬 `.env` |
 | `DATA_GO_KR_API_KEY` | 장소 확정·영업 점검. 일반음식점·휴게음식점 두 서비스 모두 활용신청 필요 | GitHub Secrets / 로컬 `.env` |
 | `GOOGLE_CSE_API_KEY`, `GOOGLE_CSE_ID` | 인스타 게시글 검색 | GitHub Secrets / 로컬 `.env` |
-| `VITE_KAKAO_JS_KEY` | 지도 표시 (브라우저에 노출됨) | 카카오 개발자 콘솔에서 배포 도메인으로 제한 |
 
 - 키를 코드·커밋·로그에 남기지 않는다. `.env`는 `.gitignore`에 넣고 `.env.example`만 커밋한다.
-- 수집용 키는 스크립트(GitHub Actions)에서만 쓴다. 웹 번들에 `VITE_` 접두사가 붙은 것 외의 키가 들어가면 안 된다.
+- 수집용 키는 스크립트(GitHub Actions)에서만 쓴다. 웹에는 키가 필요 없으므로 번들에 어떤 키도 들어가면 안 된다.
 
 ## 자동화 (`.github/workflows/daily.yml`)
 
 - 매일 KST 04:00 (cron `0 19 * * *` UTC) + 수동 실행(`workflow_dispatch`). main에 코드를 push하면 수집 없이 빌드·배포만.
 - 순서: `npm run pipeline -- --strict` → `data/` 변경이 있으면 커밋 → lint·test → `npm run build` → GitHub Pages 배포.
-- 저장소: https://github.com/hys7628/choiza-road-map (공개), 주소: https://hys7628.github.io/choiza-road-map/ . Pages Source는 "GitHub Actions"로 설정됨. Secrets에 위 키가 있어야 하고, 카카오 JavaScript SDK 도메인에 `https://hys7628.github.io`를 등록해야 지도가 나온다.
+- 저장소: https://github.com/hys7628/choiza-road-map (공개), 주소: https://hys7628.github.io/choiza-road-map/ . Pages Source는 "GitHub Actions"로 설정됨. Secrets에 위 키가 있어야 한다. 지도에는 키가 필요 없다.
 - 자동 수집이 data/를 커밋하므로 로컬에서 작업하기 전에 `git pull`부터 한다.
 - 커밋 메시지에 추가·폐업·검토 대기 건수를 요약한다.
 - 파이프라인이 실패하면 데이터를 커밋하지 않고 기존 배포를 유지한다.

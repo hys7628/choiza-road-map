@@ -1,11 +1,13 @@
-import { useMemo, useState } from 'react';
+import { lazy, Suspense, useMemo, useState } from 'react';
 import restaurantsData from '../data/restaurants.json';
 import { FilterBar } from './components/FilterBar.tsx';
-import { MapView } from './components/MapView.tsx';
 import { RestaurantCard } from './components/RestaurantCard.tsx';
 import { RestaurantList } from './components/RestaurantList.tsx';
 import { EMPTY_FILTERS, filterRestaurants, type Filters } from './lib/filters.ts';
 import type { Restaurant } from './types.ts';
+
+// 3D 지도는 용량이 커서 목록을 먼저 띄우고 따로 불러온다
+const MapView = lazy(() => import('./components/MapView.tsx').then((m) => ({ default: m.MapView })));
 
 const ALL = restaurantsData as Restaurant[];
 
@@ -39,7 +41,9 @@ export function App() {
         />
       </aside>
       <main className="map-area">
-        <MapView restaurants={visible} selectedId={selectedId} onSelect={setSelectedId} />
+        <Suspense fallback={<div className="map map-canvas" />}>
+          <MapView restaurants={visible} selectedId={selectedId} onSelect={setSelectedId} />
+        </Suspense>
         {selected && <RestaurantCard restaurant={selected} onClose={() => setSelectedId(null)} />}
       </main>
     </div>

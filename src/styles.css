@@ -36,7 +36,7 @@ select {
 
 .map-area {
   position: relative;
-  flex: 0 0 50dvh;
+  flex: 0 0 58dvh;
 }
 
 .sidebar {
@@ -53,6 +53,7 @@ select {
   }
   .sidebar {
     flex: 0 0 380px;
+    min-width: 0;
     border-top: none;
     border-right: 1px solid var(--line);
   }
@@ -205,12 +206,76 @@ select {
   background: var(--bg-soft);
 }
 
-.map-notice {
+.map .map-canvas {
+  position: absolute; /* 나중에 불러오는 maplibre-gl.css의 relative보다 우선 */
+}
+
+/* 미니어처 사진처럼 화면 위아래를 흐리게 */
+.tilt-shift {
   position: absolute;
   inset: 0;
-  display: grid;
-  place-items: center;
-  padding: 24px;
+  z-index: 1;
+  pointer-events: none;
+  backdrop-filter: blur(3px);
+  mask-image: linear-gradient(#000 2%, transparent 19%, transparent 90%, #000);
+}
+
+@media (min-width: 900px) {
+  .tilt-shift {
+    mask-image: linear-gradient(#000 4%, transparent 32%, transparent 86%, #000);
+  }
+}
+
+.map .maplibregl-ctrl-attrib {
+  font-size: 10px;
+}
+
+.shop-labels {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.shop-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 5px 11px;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  background: var(--shop);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 3px 8px rgb(30 30 60 / 30%);
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.shop-label[hidden],
+.shop-labels[hidden] {
+  display: none;
+}
+
+.shop-label[aria-current='true'] {
+  padding: 7px 15px;
+  font-size: 16px;
+}
+
+.map-notice {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  z-index: 3;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 96px);
+  border-radius: 8px;
+  background: rgb(255 255 255 / 92%);
+  padding: 10px 14px;
   color: var(--muted);
   font-size: 14px;
   text-align: center;
